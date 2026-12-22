@@ -371,9 +371,9 @@
   ],
   "implementation_files": [
     {
-      "bytes": 2357,
+      "bytes": 2361,
       "path": ".github/workflows/ci.yml",
-      "sha256": "6363fe8c37098274ce252eba2ec43fcac6b0d787cd545b38f0ce770788c0f5b7"
+      "sha256": "b3afb6a70335ac31d10b89cdd224fa333b6f4c3f1a9ae902fb636445f080ebc5"
     },
     {
       "bytes": 17831,
