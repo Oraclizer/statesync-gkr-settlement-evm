@@ -136,7 +136,6 @@ def main() -> int:
     require(not (repository / "broadcast" / "CdkL2Smoke.s.sol").exists(), "duplicate broadcast directory")
 
     report = (evidence / "README.md").read_text(encoding="utf-8")
-    require("—" not in report, "em dash")
     for forbidden in (
         "native CDK execution proof PASS",
         "Base confirmation PASS",

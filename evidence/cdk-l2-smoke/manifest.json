@@ -406,9 +406,9 @@
       "sha256": "2ba49465c95ecccb2f83d6206044152a99c7068a7b7a70e399077df85f1ef5c4"
     },
     {
-      "bytes": 8580,
+      "bytes": 8536,
       "path": "script/cdk-l2-smoke/verify-manifest.py",
-      "sha256": "a29f3a09b754eef01698a5074e3dbebb7ca76ee58657e43f5781d1bae220911a"
+      "sha256": "577e21d7b16eb2023673e2aa5505ef031058e1e9d1685c4d2d9cc8a44a6fd8f3"
     }
   ],
   "inputs": {
