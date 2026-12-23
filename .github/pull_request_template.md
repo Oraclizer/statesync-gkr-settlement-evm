@@ -6,7 +6,7 @@ Describe the user-visible or security-relevant effect of this change.
 
 - [ ] The change is focused and contains no unrelated files.
 - [ ] Documentation and status claims match the implementation and tests.
-- [ ] No internal roadmap identifiers, private paths, credentials, wallet material, RPC URLs, or deployment secrets are included.
+- [ ] No local paths, credentials, wallet material, RPC URLs, or deployment secrets are included.
 - [ ] Any compatibility, trust-boundary, or storage-layout change is called out explicitly.
 
 ## Validation
